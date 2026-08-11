@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+**/node_modules
+**/.turbo
+**/.cache
+**/.env*
+**/dist
+**/build
+**/.idea
+**/.vscode
